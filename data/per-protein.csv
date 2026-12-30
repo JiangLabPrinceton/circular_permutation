@@ -1,0 +1,73 @@
+protein,Rank,Model or feature,Setting,AUROC
+OYE1,1,Claude Fable 5.2,Cα + sequence,0.735
+OYE1,1,CARP-640M,Baseline,0.735
+OYE1,3,Conservation,Baseline,0.732
+OYE1,4,MSA-Transformer,Baseline,0.726
+OYE1,5,SplitSeek,Baseline,0.718
+OYE1,5,Claude Fable 5.2,Backbone + sequence,0.718
+OYE1,7,Gemini 4 Neon Low*,Cα + sequence,0.712
+OYE1,8,ESM-C-600M,Baseline,0.707
+CHMO,1,Claude Sonnet 5.5,Cα + sequence,0.873
+CHMO,2,Claude Opus 5.5†,Unlabeled (high effort),0.818
+CHMO,2,SplitSeek-emb,Baseline,0.818
+CHMO,4,1D+net+ESM-C-600M,Baseline,0.812
+CHMO,4,Claude Haiku 5.5,Cα only,0.812
+CHMO,6,Claude Sonnet 5.5,Heavy atoms + sequence,0.805
+CHMO,6,Gemini 4 Carbon Low*,Cα + sequence,0.805
+CHMO,6,SplitSeek,Baseline,0.805
+Xylanase,1,GPT-6-luna,Labeled (revisions),0.853
+Xylanase,2,ProtBERT,Baseline,0.833
+Xylanase,3,GPT-6-luna,Backbone + sequence,0.811
+Xylanase,4,ProtGPT2,Baseline,0.806
+Xylanase,5,CARP-640M,Baseline,0.783
+Xylanase,5,AIDO-16B,Baseline,0.783
+Xylanase,7,Claude Sonnet 5.5,Unlabeled (standard),0.778
+Xylanase,8,Claude Sonnet 5,Backbone + sequence,0.764
+Cutinase,1,CARP-640M,Baseline,0.980
+Cutinase,2,Gemini 4 Carbon Low*,Cα + sequence,0.975
+Cutinase,3,1D-stack+net,Baseline,0.970
+Cutinase,3,1D-stack,Baseline,0.970
+Cutinase,3,SplitSeek-emb,Baseline,0.970
+Cutinase,6,Claude Fable 5.2,Heavy atoms + sequence,0.965
+Cutinase,7,Gemini 4 Neon Low*,Backbone + sequence,0.960
+Cutinase,8,Claude Fable 5.2,Cα + sequence,0.950
+GFPuv,1,GPT-6.1-sol,Cα + sequence,0.948
+GFPuv,1,ESM2-650M-L30,Baseline,0.948
+GFPuv,3,GPT-6-astra,Unlabeled (high effort),0.935
+GFPuv,3,GPT-6.1-sol,Backbone + sequence,0.935
+GFPuv,5,GPT-6.2-astra,Labeled (one pass),0.922
+GFPuv,6,GPT-6.2-astra,Labeled (revisions),0.916
+GFPuv,6,GPT-6-luna,Unlabeled (high effort),0.916
+GFPuv,8,GPT-6.3-astra,Heavy atoms + sequence,0.909
+Superfolder GFP,1,ESM2-8M,Baseline,1.000
+Superfolder GFP,2,GPT-6-luna,Cα + IDs,0.875
+Superfolder GFP,2,Claude Sonnet 5.5,Cα + sequence,0.875
+Superfolder GFP,2,ESM2-650M-L30,Baseline,0.875
+Superfolder GFP,5,GPT-6-luna,Labeled (one pass),0.833
+Superfolder GFP,5,Gemini 4 Hydrogen Medium*,Cα + IDs,0.833
+Superfolder GFP,5,ESM-C-600M,Baseline,0.833
+Superfolder GFP,5,GPT-6.2-sol,Cα + IDs,0.833
+Interleukin-1β,1,GPT-6.3-astra,Heavy atoms + sequence,1.000
+Interleukin-1β,1,GPT-6.2-astra,Cα + sequence,1.000
+Interleukin-1β,1,GPT-6-astra,Cα + sequence,1.000
+Interleukin-1β,4,GPT-6.2-astra,Heavy atoms + sequence,0.950
+Interleukin-1β,4,GPT-6-astra,Heavy atoms + sequence,0.950
+Interleukin-1β,4,GPT-6.3-astra,Backbone + sequence,0.950
+Interleukin-1β,4,GPT-6.2-astra,Backbone + sequence,0.950
+Interleukin-1β,4,GPT-6.1-sol,Cα + sequence,0.950
+LOV2,1,Claude Sonnet 5.5,Labeled (revisions),1.000
+LOV2,1,GPT-6.3-astra,Unlabeled (high effort),1.000
+LOV2,1,GPT-6-luna,Labeled (one pass),1.000
+LOV2,1,Claude Opus 5.5,Unlabeled (standard),1.000
+LOV2,1,Gemini 4 Neon Low*,Cα + IDs,1.000
+LOV2,1,Gemini 4 Carbon Low*,Cα + IDs,1.000
+LOV2,1,Gemini 4 Carbon Low*,Backbone + sequence,1.000
+LOV2,1,Claude Sonnet 5,Backbone + sequence,1.000
+mCherry,1,GPT-6.1-terra,Unlabeled (standard),1.000
+mCherry,1,Claude Fable 5.2,Cα + IDs,1.000
+mCherry,1,GPT-6-sol,Backbone + sequence,1.000
+mCherry,1,GPT-6-sol,Cα only,1.000
+mCherry,1,xTrimoPGLM-1B,Baseline,1.000
+mCherry,1,UniRep,Baseline,1.000
+mCherry,1,ProGen2-large,Baseline,1.000
+mCherry,1,MSA-Transformer,Baseline,1.000
